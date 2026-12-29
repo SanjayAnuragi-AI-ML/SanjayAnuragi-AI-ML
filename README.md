@@ -2,7 +2,7 @@
 
 <img src="p-hero.svg" alt="Sanjay Anuragi - Full Stack Developer, MLOps Engineer, Data Science and Deep Learning" width="100%" />
 
-<a href="sanjayanuragi-ai-ml.github.io"><b>Portfolio</b></a> &nbsp;•&nbsp;
+<a href="https://sanjayanuragi-ai-ml.github.io"><b>Portfolio</b></a> &nbsp;•&nbsp;
 <a href="mailto:sanjaygill1410@gmail.com"><b>Email</b></a> &nbsp;•&nbsp;
 <a href="https://github.com/sanjaygill-ai-ml?tab=repositories"><b>Repositories</b></a>
 
