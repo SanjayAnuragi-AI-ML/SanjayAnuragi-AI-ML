@@ -45,14 +45,16 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 </div>
 
-<p align="center">
-  <a href="https://github.com/sanjaygill-ai-ml/AutoML-MLOps-Platform">AutoML-MLOps-Platform</a> ·
-  <a href="https://github.com/sanjaygill-ai-ml/DeepResearch-AI-Agents">DeepResearch-AI-Agents</a> ·
-  <a href="https://github.com/sanjaygill-ai-ml/Mental-Health-Score-Predictor">Mental-Health-Score-Predictor</a><br/>
-  <a href="https://github.com/sanjaygill-ai-ml/SnapShort-AI-Attendance-APP">SnapShort-AI-Attendance-APP</a> ·
-  <a href="https://github.com/sanjaygill-ai-ml/Neural-Style-Transfer">Neural-Style-Transfer</a> ·
-  <a href="https://github.com/sanjaygill-ai-ml/Emotion-Classification-NLP">Emotion-Classification-NLP</a>
-</p>
+<div align="center">
+
+<a href="https://github.com/SanjayAnuragi-AI-ML/-AutoML-MLOps-Platform">AutoML-MLOps-Platform</a> ·
+<a href="https://github.com/SanjayAnuragi-AI-ML/DeepResearch-AI-Agents">DeepResearch-AI-Agents</a> ·
+<a href="https://github.com/SanjayAnuragi-AI-ML/Mental-Health-Score-Predictor_MLops">Mental-Health-Score-Predictor</a><br>
+<a href="https://github.com/SanjayAnuragi-AI-ML/SnapShort-AI-Attendance-APP-">SnapShort-AI-Attendance-APP</a> ·
+<a href="https://github.com/SanjayAnuragi-AI-ML/AI-Based-Neural-Style-Transfer-NST-">Neural-Style-Transfer</a> ·
+<a href="https://github.com/SanjayAnuragi-AI-ML/Emotion-Classification-NLP-with-DL-Project">Emotion-Classification-NLP</a>
+
+</div>
 
 ## Experience
 
