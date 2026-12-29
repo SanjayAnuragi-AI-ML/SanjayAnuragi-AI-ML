@@ -68,8 +68,6 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <img src="p-footer.svg" alt="Thanks for visiting - Sanjay Anuragi" width="100%" />
 
-<h2><a href="https://sanjayanuragi-ai-ml.github.io">🌐 Portfolio</a></h2>
-
 <p>
   <b>Let's connect:</b>
   <a href="https://sanjayanuragi-ai-ml.github.io">Portfolio</a> •
