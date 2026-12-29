@@ -68,6 +68,13 @@ Alongside my studies I work as a **Business Analyst in an aviation department**,
 
 <img src="p-footer.svg" alt="Thanks for visiting - Sanjay Anuragi" width="100%" />
 
-**Let's connect:** [Portfolio]("https://sanjayanuragi-ai-ml.github.io") • [Email](mailto:sanjaygill1410@gmail.com) • [GitHub](https://github.com/sanjayanuragi-ai-ml)
+<h2><a href="https://sanjayanuragi-ai-ml.github.io">🌐 Portfolio</a></h2>
+
+<p>
+  <b>Let's connect:</b>
+  <a href="https://sanjayanuragi-ai-ml.github.io">Portfolio</a> •
+  <a href="mailto:sanjaygill1410@gmail.com">Email</a> •
+  <a href="https://github.com/SanjayAnuragi-AI-ML">GitHub</a>
+</p>
 
 </div>
